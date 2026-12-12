@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Explorer | Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Product Explorer</h1>
+        <p>Explore products using live API data</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+            </select>
+
+            <select id="sortSelect">
+                <option value="default">Default Order</option>
+                <option value="az">Name: A to Z</option>
+                <option value="za">Name: Z to A</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </section>
+
+        <p id="statusMessage">Loading products...</p>
+
+        <section id="productContainer" class="product-grid"></section>
+
+    </main>
+
+    <footer>
+        <p>Data Explorer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
